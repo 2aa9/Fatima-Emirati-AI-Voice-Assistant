@@ -3,7 +3,7 @@
 A voice assistant built for Emirati homes, spoken to as **"يا فاطمة."** Designed around real Emirati dialect (not just MSA with a Gulf accent), with a strong focus on elderly users — Quran playback, patient companionship, and everyday agent tasks like phone calls and appointment booking.
 
 ## Status
-🟡 Early planning / pre-prototype
+**Mac prototype; not a public app release.** A newer local build on Apple Silicon includes a voice interaction loop with push-to-talk and an experimental Emirati wake phrase. The Mac detects the wake phrase locally; the prototype uses a configured speech provider for the active request. This repository documents the design. The current Mac source and any personal recordings or logs are not included here.
 
 ## Docs
 - [`docs/technical-plan.md`](docs/technical-plan.md) — architecture, ASR/TTS strategy, the Ramsa Lab dialect module integration, LLM/dialogue design, privacy & UAE regulatory notes, hardware, and the phased roadmap.
@@ -21,4 +21,4 @@ A voice assistant built for Emirati homes, spoken to as **"يا فاطمة."** D
 Full detail in the technical plan doc above.
 
 ## Contributing
-Not yet open for external contributions — this is a private early-stage project.
+The project is still experimental and is not currently accepting external contributions.
